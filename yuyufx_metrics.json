@@ -1,11 +1,11 @@
 {
     "vixwma": 25.046166666666668,
     "warmode": "WAR",
-    "updated_at": "12/11 07:06:02",
-    "ts": 1796940362,
-    "slot_ts": 1796940000,
+    "updated_at": "12/11 07:15:02",
+    "ts": 1796940902,
+    "slot_ts": 1796940900,
     "fear_vix": 25.02,
     "fear_vix5": 20.57831325301205,
-    "fear_ts": 1796940362,
-    "recent": "slot_ts,warmode,fear_vix,fear_vix5,kind\n1796940000,WAR,25.02,20.5783,L\n"
+    "fear_ts": 1796940902,
+    "recent": "slot_ts,warmode,fear_vix,fear_vix5,kind\n1796940000,WAR,25.02,20.5783,L\n1796940900,WAR,25.02,20.5783,L\n"
 }
